@@ -8,6 +8,10 @@ A smart HTML5 video player that automatically pauses when you switch tabs or win
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
+## 📦 Repository
+
+**GitHub**: [https://github.com/7amo127/Video-Focus_blur.git](https://github.com/7amo127/Video-Focus_blur.git)
+
 ## ✨ Features
 
 - 🔄 **Auto Pause/Resume** - Automatically pauses video when switching tabs and resumes on return
@@ -23,12 +27,27 @@ A smart HTML5 video player that automatically pauses when you switch tabs or win
 
 ## 🚀 Quick Start
 
-### Option 1: Direct Use
-1. Download the HTML file
-2. Open it in any modern web browser
-3. Start playing videos immediately!
+### Installation
 
-### Option 2: Web Server
+#### Option 1: Clone from GitHub
+```bash
+git clone https://github.com/7amo127/Video-Focus_blur.git
+cd Video-Focus_blur
+```
+
+#### Option 2: Download ZIP
+1. Go to [https://github.com/7amo127/Video-Focus_blur.git](https://github.com/7amo127/Video-Focus_blur.git)
+2. Click the green "Code" button
+3. Select "Download ZIP"
+4. Extract the files
+
+### Running the Project
+
+#### Option 1: Direct Use
+1. Open the HTML file in any modern web browser
+2. Start playing videos immediately!
+
+#### Option 2: Web Server
 ```bash
 # Using Python 3
 python -m http.server 8000
