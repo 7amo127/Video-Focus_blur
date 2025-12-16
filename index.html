@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Focus/Blur Test</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+  <div class="container">
+      <h1>🎥 Auto Pause Video Player</h1>
+      
+      <div class="info">
+        <p><strong>How it works:</strong> Video automatically pauses when you switch to another tab/window and resumes when you return.</p>
+        <p><strong>Note:</strong> Auto-play only works if the video was already playing when you left.</p>
+      </div>
+
+      <video id="myVideo" controls>
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+
+      <div class="status">
+        <div class="status-item">
+          <div class="status-label">Tab Status</div>
+          <div class="status-value" id="tabStatus">Active</div>
+        </div>
+        <div class="status-item">
+          <div class="status-label">Video Status</div>
+          <div class="status-value" id="videoStatus">Paused</div>
+        </div>
+        <div class="status-item">
+          <div class="status-label">Auto-Pause</div>
+          <div class="status-value active" id="autoPauseStatus">Enabled</div>
+        </div>
+      </div>
+
+      <div class="controls">
+        <button class="btn-primary" id="playBtn">Play</button>
+        <button class="btn-secondary" id="pauseBtn">Pause</button>
+        <button class="btn-secondary" id="toggleAutoBtn">Disable Auto-Pause</button>
+      </div>
+
+      <div class="file-input-wrapper">
+        <input type="file" id="fileInput" accept="video/*">
+        <label for="fileInput" class="file-label">📁 Load Your Video</label>
+        <div class="filename" id="filename"></div>
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
